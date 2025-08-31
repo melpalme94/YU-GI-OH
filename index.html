@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yu-Gi-Oh! RPG Retro + Jokenpô</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="src/styles/reset.css">
+    <link rel="stylesheet" href="src/styles/main.css">
+    <link rel="stylesheet" href="src/styles/buttons.css">
+    <link rel="stylesheet" href="src/styles/containers_and_frames.css">
+</head>
+<body>
+
+    <!-- Vídeo de fundo com overlay -->
+    <div id="video-container">
+        <video autoplay muted loop id="video-bg">
+            <source src="src/assets/video/yugi.mp4" type="video/mp4">
+        </video>
+        <div id="video-overlay"></div>
+    </div>
+
+    <!-- Jogo de Cartas -->
+    <h1>Duelo de Cartas Yu-Gi-Oh!</h1>
+
+    <div id="placar">
+        <span id="placar-jogador">Você: 0</span> | 
+        <span id="placar-inimigo">Inimigo: 0</span>
+    </div>
+
+    <div id="escolha">
+        <button id="btn-ataque">Ataque</button>
+        <button id="btn-defesa">Defesa</button>
+    </div>
+
+    <div id="player-area" class="container">
+        <h2>Você</h2>
+        <div id="carta-jogador" class="card-frame"></div>
+    </div>
+
+    <div id="enemy-area" class="container">
+        <h2>Inimigo</h2>
+        <div id="carta-inimigo" class="card-frame"></div>
+    </div>
+
+    <!-- Mini-Jogo Jokenpô -->
+    <h1>Mini-Jogo: Jokenpô</h1>
+
+    <div id="jokenpo">
+        <div id="jogador-jp">
+            <h2>Você</h2>
+            <p id="escolha-jogador">?</p>
+        </div>
+
+        <div id="inimigo-jp">
+            <h2>Inimigo</h2>
+            <p id="escolha-inimigo">?</p>
+        </div>
+
+        <div id="botoes-jp">
+            <button class="jp-btn" data-escolha="pedra">Pedra</button>
+            <button class="jp-btn" data-escolha="papel">Papel</button>
+            <button class="jp-btn" data-escolha="tesoura">Tesoura</button>
+        </div>
+
+        <p id="resultado-jp">Faça sua escolha!</p>
+        <p id="placar-jp">Você: 0 | Inimigo: 0</p>
+    </div>
+
+    <!-- JS -->
+    <script src="src/scripts/engine.js"></script>
+</body>
+</html>
